@@ -38,9 +38,3 @@ En Windows con Visual Studio, use `cl` o cree un proyecto en el IDE. En algunas 
 
 **Notas**
 - Los ejemplos están pensados para estudio y experimentación; puede cambiar los parámetros (demoras, repeticiones, número de hilos/jugadores) para observar comportamientos concurrentes.
-- Si quieres, puedo:
-  - Añadir instrucciones específicas para compilar en Windows (MSVC/MinGW).
-  - Documentar cada archivo con comentarios más detallados.
-
----
-
